@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikita - Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Persistent thematic fuchsia pink vignette overlay -->
+    <div class="pink-vignette"></div>
+
+    <!-- Burger Menu Button -->
+    <div class="menu-btn" id="menuBtn">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+    </div>
+
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay" id="navOverlay">
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About Me</a></li>
+            <li><a href="#interests" class="nav-link">Interests</a></li>
+            <li><a href="#contact" class="nav-link">Contact Me</a></li>
+        </ul>
+    </div>
+
+    <!-- Toggle Effect Button -->
+    <button class="blossom-toggle" id="blossomToggle" aria-label="Toggle Effect">
+        <i class="fas fa-spa"></i>
+    </button>
+
+    <!-- Cherry Blossom Container -->
+    <div id="blossomContainer"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="landing-image-container">
+            <img src="landingphoto.png" alt="Nikita" class="hero-image">
+        </div>
+    </section>
+
+    <!-- Rich & Minimal About Section -->
+    <section class="about-section" id="about">
+        <!-- Floating decorative ambient glow -->
+        <div class="ambient-glow"></div>
+
+        <div class="about-container">
+            <div class="about-grid">
+                <!-- Image Wrapper with elegant animated frame (girly & elegant effect) -->
+                <div class="about-image-wrapper">
+                    <img src="about-photo.jpg" alt="About Nikita" class="about-img"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\' font-size=\'20\'>Add about-photo.jpg</text></svg>'">
+                    <div class="elegant-frame"></div>
+                </div>
+
+                <!-- Text Content directly placed by user -->
+                <div class="about-text-content">
+                    <h2 class="about-title">About Me</h2>
+                    <div class="pink-divider"></div>
+                    <div class="about-description">
+                        <p>I am a multifaceted creator who thrives at the intersection of technology and art. With a
+                            strong foundation in software development, I build elegant digital experiences, while my
+                            passion for brand modeling and content creation allows me to express narratives visually.
+                        </p>
+                        <p>Whether I am writing clean code, curating aesthetic lifestyle content, or stepping in front
+                            of the lens, I bring absolute authenticity and a meticulous eye for detail to every creative
+                            endeavor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Expanding Interests Section -->
+    <section class="interests-section" id="interests">
+        <!-- Floating decorative ambient glow for interests -->
+        <div class="ambient-glow" style="left: auto; right: 10vw; top: 20%;"></div>
+
+        <h2 class="about-title" style="text-align: center;">My Interests</h2>
+        <div class="pink-divider" style="margin: 0 auto 10px auto;"></div>
+
+        <div class="interests-container">
+            <!-- Fitness -->
+            <div class="interest-panel" style="background-image: url('fitness.jpg');">
+                <div class="interest-content">
+                    <i class="fas fa-dumbbell interest-icon"></i>
+                    <h3>Fitness</h3>
+                    <p>Embracing strength and wellness, dedicating time to sculpt both body and mind through disciplined
+                        routines.</p>
+                </div>
+            </div>
+
+            <!-- Music -->
+            <div class="interest-panel" style="background-image: url('music.jpg');">
+                <div class="interest-content">
+                    <i class="fas fa-headphones-alt interest-icon"></i>
+                    <h3>Listening to Music</h3>
+                    <p>Finding rhythm and inspiration in every beat, setting the aesthetic soundtrack to my creative
+                        life.</p>
+                </div>
+            </div>
+
+            <!-- Cold Coffee -->
+            <div class="interest-panel" style="background-image: url('coffee.jpg');">
+                <div class="interest-content">
+                    <i class="fas fa-coffee interest-icon"></i>
+                    <h3>Cold Coffee</h3>
+                    <p>Fueling my creativity and late-night coding sessions with the perfect, icy brew.</p>
+                </div>
+            </div>
+
+            <!-- Makeup -->
+            <div class="interest-panel" style="background-image: url('makeup.jpg');">
+                <div class="interest-content">
+                    <i class="fas fa-spa interest-icon"></i>
+                    <h3>Makeup</h3>
+                    <p>Expressing artistry and enhancing natural elegance through highly creative and chic makeup looks.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Travelling -->
+            <div class="interest-panel" style="background-image: url('travel.jpg');">
+                <div class="interest-content">
+                    <i class="fas fa-globe-americas interest-icon"></i>
+                    <h3>Travelling</h3>
+                    <p>Exploring new destinations, absorbing diverse cultures, and capturing beautiful moments around
+                        the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Contact Section -->
+    <section class="contact-section" id="contact">
+        <!-- Hanging Cards Decoration -->
+        <div class="hanging-cards-container">
+            <!-- Card 1 -->
+            <div class="hanging-card-wrapper" style="left: 5%; animation-duration: 4.2s; animation-delay: 0s;">
+                <div class="thread" style="height: 160px;"></div>
+                <div class="card-frame" style="transform: rotate(-3deg);">
+                    <img src="card1.jpg" alt="Nikita"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\'>card1.jpg</text></svg>'">
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="hanging-card-wrapper" style="left: 20%; animation-duration: 5.1s; animation-delay: 1.2s;">
+                <div class="thread" style="height: 90px;"></div>
+                <div class="card-frame" style="transform: rotate(5deg);">
+                    <img src="card2.jpg" alt="Nikita"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\'>card2.jpg</text></svg>'">
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="hanging-card-wrapper"
+                style="right: 20%; left: auto; animation-duration: 4.8s; animation-delay: 0.5s;">
+                <div class="thread" style="height: 110px;"></div>
+                <div class="card-frame" style="transform: rotate(-4deg);">
+                    <img src="card3.jpg" alt="Nikita"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\'>card3.jpg</text></svg>'">
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="hanging-card-wrapper"
+                style="right: 5%; left: auto; animation-duration: 5.5s; animation-delay: 2s;">
+                <div class="thread" style="height: 190px;"></div>
+                <div class="card-frame" style="transform: rotate(2deg);">
+                    <img src="card4.jpg" alt="Nikita"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\'>card4.jpg</text></svg>'">
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="hanging-card-wrapper"
+                style="left: 50%; margin-left: -80px; animation-duration: 4.5s; animation-delay: 1s;">
+                <div class="thread" style="height: 60px;"></div>
+                <div class="card-frame" style="transform: rotate(-5deg);">
+                    <img src="card5.jpg" alt="Nikita"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23111\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23ff00ff\' font-family=\'sans-serif\'>card5.jpg</text></svg>'">
+                </div>
+            </div>
+        </div>
+
+        <!-- Rotating ambient rings -->
+        <div class="contact-bg-elements">
+            <div class="contact-circle contact-circle-1"></div>
+            <div class="contact-circle contact-circle-2"></div>
+        </div>
+
+        <div class="contact-content-wrapper">
+            <h2 class="about-title" style="text-align: center; margin-bottom: 10px;">Let's Connect</h2>
+            <div class="pink-divider" style="margin: 0 auto;"></div>
+
+            <!-- Glassmorphism Icon Dock -->
+            <div class="contact-dock">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/nikitasinghhh____/" class="contact-icon instagram" target="_blank"
+                    title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/nikita-singh-03111998/" class="contact-icon linkedin"
+                    target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+
+                <!-- Gmail -->
+                <a href="mailto:niharikasingh11892@gmail.com" class="contact-icon gmail" title="Email Me">
+                    <i class="fas fa-envelope"></i>
+                    <span>Gmail</span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/nikitaaa-singh" class="contact-icon github" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <!-- LeetCode -->
+                <a href="https://leetcode.com/u/Nikita-19/" class="contact-icon leetcode" target="_blank"
+                    title="LeetCode">
+                    <i class="fas fa-code"></i>
+                    <span>LeetCode</span>
+                </a>
+
+                <!-- CV Download -->
+                <a href="cv.pdf" class="contact-icon cv" download title="Download CV">
+                    <i class="fas fa-file-download"></i>
+                    <span>Resume</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script for Navigation and Petals -->
+    <script src="script.js"></script>
+</body>
+
+</html>
